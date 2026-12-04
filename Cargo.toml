@@ -1,0 +1,13 @@
+[package]
+name = "bitfield-decode"
+version = "0.1.0"
+edition = "2021"
+authors = ["Noah Hayes"]
+description = "Decode integer bitmasks into named fields."
+license = "MIT"
+
+[lib]
+name = "bitfield"
+path = "src/lib.rs"
+
+[dependencies]
